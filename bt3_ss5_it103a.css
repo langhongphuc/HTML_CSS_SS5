@@ -1,0 +1,19 @@
+body {
+    background-color: #f4f4f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.head {
+    text-align: center;
+}
+
+.service {
+    color:#1e90ff;
+}
+
+.implant {
+    text-decoration: line-through underline;
+}
+
+.dieutri {
+    word-spacing: 6px
+}

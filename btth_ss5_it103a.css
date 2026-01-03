@@ -1,0 +1,48 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.header {
+    background-color: rgb(3 132 198);
+    color: white;
+    text-align: center;
+}
+
+.title {
+}
+
+.slogan {
+}
+
+.main {
+    background-color:hsl(204deg 100% 97.06%)
+}
+
+.heading {
+    color:hsl(199.68deg 81.7% 30%);
+}
+
+.takecare {
+    color:hsl(207.69deg 73.04% 53.26%)
+}
+
+.note {
+    color:hsl(0, 69%, 39%)
+}
+
+.service-item:hover {
+    color:rgb(7, 117, 117);
+}
+
+.service-item {
+    List-style : none; 
+}
+
+.link:hover {
+    color:rgb(3, 81, 84);
+}
+
+.footer {
+    background-color: rgb(3 132 198);
+    color: white;
+    text-align: center;
+}

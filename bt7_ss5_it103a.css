@@ -1,0 +1,20 @@
+body {
+    text-align: center;
+}
+.head {
+    text-align: center;
+    background-color: hsl(240deg 29.41% 96.67%);
+    color:#1e90ff;
+}
+
+h3 {
+    color:#1e90ff;
+}
+
+.cosomot {
+    color:red;
+}
+
+.cosoba {
+    text-decoration: underline;
+}

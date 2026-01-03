@@ -1,0 +1,20 @@
+body {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h2 {
+    color:#1e90ff;
+}
+
+h3 {
+    color:#1e90ff;
+}
+
+.main {
+    background-color: hsl(199.2deg 100% 95.1%);
+}
+
+img:hover {
+    background-color: #e6f7ff;
+}

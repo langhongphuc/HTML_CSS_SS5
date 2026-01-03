@@ -1,0 +1,26 @@
+body {
+    text-align: center;
+    height: 50px;
+}
+
+h1 {
+    color:#1e90ff;
+}
+
+input {
+    border: 1px solid #1e90ff;
+    height: 40px;
+    width:150px;
+}
+
+textarea {
+    border: 1px solid #1e90ff;
+    height: 80px;
+    width:300px;
+}
+
+button {
+    border: 1px solid black;
+    background-color: #00bfff;
+    color: white;
+}
